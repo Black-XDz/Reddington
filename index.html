@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REDDINGTON by jvTE — Guest House tout confort à Douala</title>
+<meta name="description" content="REDDINGTON by jvTE à Douala, face au Grand Mall : appartements climatisés avec cuisine et micro-ondes équipés, salle de bain privée, Wi-Fi et parking gratuits. Un cadre élégant pour vos séjours.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="REDDINGTON by jvTE — Douala, Cameroun">
+<meta property="og:description" content="Guest house tout confort face au Grand Mall à Douala. Climatisation, cuisine équipée, Wi-Fi et parking gratuits.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CM">
+
+<!-- Favicon (SVG intégrée — motif claustra / brise-soleil, signature du site) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A1414'/%3E%3Cg fill='none' stroke='%23C23C4C' stroke-width='3'%3E%3Cpath d='M14 44 L32 14 L50 44 Z'/%3E%3Cpath d='M22 44 L32 26 L42 44'/%3E%3C/g%3E%3C/svg%3E">
+
+<!-- Polices premium : Fraunces (display, caractère chaleureux) + Work Sans (texte) + Space Mono (repères/étiquettes) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Données structurées Schema.org — uniquement les informations fournies -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "REDDINGTON by jvTE",
+  "description": "Guest house tout confort face au Grand Mall à Douala. Climatisation, cuisine équipée, Wi-Fi et parking gratuits.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Face Grand Mall, N3",
+    "addressLocality": "Douala",
+    "addressCountry": "CM"
+  },
+  "telephone": "+237 6 97 10 89 52",
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Climatisation" },
+    { "@type": "LocationFeatureSpecification", "name": "Wi-Fi" },
+    { "@type": "LocationFeatureSpecification", "name": "Parking" },
+    { "@type": "LocationFeatureSpecification", "name": "Cuisine équipée" },
+    { "@type": "LocationFeatureSpecification", "name": "Micro-ondes" },
+    { "@type": "LocationFeatureSpecification", "name": "Salle de bain privée" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.0",
+    "reviewCount": "15",
+    "bestRating": "5"
+  }
+}
+</script>
+
+<style>
+/* ==========================================================================
+   REDDINGTON by jvTE — Feuille de style
+   Système de tokens : couleurs, typographie, rythme d'espacement.
+   Signature visuelle : motif "claustra" (brise-soleil ajouré), inspiré des
+   claustras architecturaux ouest-africains qui filtrent lumière et chaleur —
+   il structure les séparateurs, le fond du héros et les bordures de section.
+   ========================================================================== */
+
+:root{
+  /* Couleurs */
+  --ivoire:        #FAF6EE;
+  --beige:         #EFE4D2;
+  --beige-doux:    #F4ECDF;
+  --or:            #9B2A3A;
+  --or-clair:      #C23C4C;
+  --anthracite:    #26261F;
+  --anthracite-80: rgba(38,38,31,.8);
+  --vert:          #1A1414;
+  --vert-fonce:    #100D0D;
+  --blanc:         #FFFFFF;
+
+  /* Typographie */
+  --f-display: 'Fraunces', 'Iowan Old Style', serif;
+  --f-texte:   'Work Sans', -apple-system, sans-serif;
+  --f-mono:    'Space Mono', monospace;
+
+  /* Rythme */
+  --section-pad: 148px;
+  --section-pad-mobile: 84px;
+  --container: 1240px;
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *,*::before,*::after{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+}
+
+body{
+  margin:0;
+  font-family: var(--f-texte);
+  color: var(--anthracite);
+  background: var(--ivoire);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+button{ font-family: inherit; cursor:pointer; }
+ul{ margin:0; padding:0; list-style:none; }
+h1,h2,h3,h4{ margin:0; font-family: var(--f-display); font-weight:500; }
+p{ margin:0; }
+
+:focus-visible{
+  outline: 2px solid var(--or);
+  outline-offset: 3px;
+}
+
+.container{
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 40px;
+}
+@media (max-width: 720px){
+  .container{ padding: 0 22px; }
+}
+
+.section{ padding: var(--section-pad) 0; position:relative; }
+@media (max-width: 900px){
+  .section{ padding: var(--section-pad-mobile) 0; }
+}
+.section--beige{ background: var(--beige-doux); }
+.section--vert{ background: var(--vert); color: var(--ivoire); }
+
+.eyebrow{
+  font-family: var(--f-mono);
+  font-size: 12.5px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--or);
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom: 22px;
+}
+.eyebrow::before{
+  content:"";
+  width: 30px; height:1px;
+  background: var(--or);
+}
+
+.section-head{
+  max-width: 640px;
+  margin-bottom: 64px;
+}
+.section-head h2{
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.12;
+  letter-spacing: -.01em;
+}
+.section-head p{
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--anthracite-80);
+}
+.section--vert .section-head p{ color: rgba(250,246,238,.78); }
+
+/* Motif claustra (SVG en fond, répété), utilisé comme séparateur signature */
+.claustra-divider{
+  height: 46px;
+  width:100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='46' viewBox='0 0 64 46'%3E%3Cg fill='none' stroke='%239B2A3A' stroke-width='1.2' opacity='0.55'%3E%3Cpath d='M4 40 L32 6 L60 40'/%3E%3Cpath d='M14 40 L32 18 L50 40'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  background-size: 64px 46px;
+}
+
+/* Boutons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family: var(--f-texte);
+  font-weight:600;
+  font-size: 14.5px;
+  letter-spacing:.01em;
+  padding: 16px 30px;
+  border-radius: 2px;
+  border: 1px solid transparent;
+  transition: transform .45s var(--ease), background .3s ease, color .3s ease, border-color .3s ease;
+  white-space: nowrap;
+}
+.btn-primary{
+  background: var(--or);
+  color: var(--vert-fonce);
+}
+.btn-primary:hover{ background: var(--or-clair); transform: translateY(-2px); }
+.btn-ghost{
+  background: transparent;
+  color: var(--ivoire);
+  border-color: rgba(250,246,238,.4);
+}
+.btn-ghost:hover{ border-color: var(--or); color: var(--or-clair); transform: translateY(-2px); }
+.btn-dark{
+  background: var(--anthracite);
+  color: var(--ivoire);
+}
+.btn-dark:hover{ background: var(--vert-fonce); transform: translateY(-2px); }
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+header{
+  position: fixed;
+  top:0; left:0; right:0;
+  z-index: 500;
+  padding: 26px 0;
+  transition: padding .4s var(--ease), background .4s var(--ease), box-shadow .4s var(--ease);
+}
+header.is-scrolled{
+  padding: 14px 0;
+  background: rgba(250,246,238,.92);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 0 rgba(38,38,31,.08);
+}
+.header-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 24px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-family: var(--f-display);
+  font-size: 19px;
+  letter-spacing: .01em;
+  color: var(--ivoire);
+  transition: color .4s ease;
+}
+header.is-scrolled .logo{ color: var(--anthracite); }
+.logo-mark{ width:34px; height:34px; flex-shrink:0; }
+.logo small{
+  display:block;
+  font-family: var(--f-mono);
+  font-size: 9.5px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--or-clair);
+  margin-top: 2px;
+}
+
+nav.main-nav{ display:flex; align-items:center; gap: 38px; }
+nav.main-nav a{
+  font-size: 14px;
+  color: rgba(250,246,238,.88);
+  position:relative;
+  padding: 4px 0;
+  transition: color .3s ease;
+}
+header.is-scrolled nav.main-nav a{ color: var(--anthracite); }
+nav.main-nav a::after{
+  content:"";
+  position:absolute; left:0; right:0; bottom:0;
+  height:1px; background: var(--or);
+  transform: scaleX(0); transform-origin:left;
+  transition: transform .35s var(--ease);
+}
+nav.main-nav a:hover::after{ transform: scaleX(1); }
+
+.header-cta{ display:flex; align-items:center; gap:18px; }
+.burger{
+  display:none;
+  width: 40px; height:40px;
+  border:none; background:transparent;
+  position:relative;
+}
+.burger span{
+  position:absolute; left:8px; right:8px; height:2px; background: var(--ivoire);
+  transition: all .3s ease;
+}
+header.is-scrolled .burger span{ background: var(--anthracite); }
+.burger span:nth-child(1){ top:14px; }
+.burger span:nth-child(2){ top:22px; }
+.burger span:nth-child(3){ top:30px; }
+.burger.active span:nth-child(1){ transform: translateY(8px) rotate(45deg); }
+.burger.active span:nth-child(2){ opacity:0; }
+.burger.active span:nth-child(3){ transform: translateY(-8px) rotate(-45deg); }
+
+@media (max-width: 980px){
+  nav.main-nav{
+    position: fixed; inset:0 0 0 auto; width: min(340px, 84vw);
+    background: var(--vert-fonce);
+    flex-direction: column; align-items:flex-start;
+    padding: 110px 40px 40px;
+    gap: 26px;
+    transform: translateX(100%);
+    transition: transform .5s var(--ease);
+  }
+  nav.main-nav.open{ transform: translateX(0); }
+  nav.main-nav a{ color: var(--ivoire); font-size:18px; }
+  .header-cta .btn-ghost{ display:none; }
+  .burger{ display:block; }
+}
+
+/* ==========================================================================
+   HERO — composition asymétrique, pas de bandeau classique
+   ========================================================================== */
+.hero{
+  position: relative;
+  min-height: 100svh;
+  display:flex;
+  align-items:flex-end;
+  background: var(--vert-fonce);
+  overflow:hidden;
+  padding-top: 120px;
+}
+.hero-bg{
+  position:absolute; inset:0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 38% 100%, 30% 82%, 0 88%);
+}
+.hero-bg img{
+  width:100%; height:100%; object-fit:cover;
+  transform: scale(1.08);
+  filter: saturate(.92) brightness(.6);
+}
+.hero-bg::after{
+  content:"";
+  position:absolute; inset:0;
+  background: linear-gradient(190deg, rgba(20,39,32,.15) 10%, rgba(20,39,32,.85) 92%);
+}
+.hero-claustra{
+  position:absolute; left:0; top:0; bottom:0; width:46%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23C23C4C' stroke-width='1' opacity='0.14'%3E%3Ccircle cx='60' cy='60' r='34'/%3E%3Cpath d='M60 6 L60 114 M6 60 L114 60'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+  pointer-events:none;
+}
+
+.hero-inner{
+  position:relative; z-index:2;
+  width:100%;
+  padding-bottom: 90px;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 60px;
+  align-items:end;
+}
+
+.hero-eyebrow{
+  font-family: var(--f-mono);
+  color: var(--or-clair);
+  font-size: 13px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  margin-bottom: 26px;
+  display:flex; align-items:center; gap:12px;
+}
+.hero-eyebrow::before{ content:""; width:44px; height:1px; background: var(--or-clair); }
+
+.hero h1{
+  color: var(--ivoire);
+  font-size: clamp(44px, 7vw, 92px);
+  line-height: .98;
+  letter-spacing: -.015em;
+  font-weight: 400;
+}
+.hero h1 em{ font-style: italic; color: var(--or-clair); font-weight:400; }
+
+.hero-slogan{
+  margin-top: 26px;
+  font-size: clamp(17px, 1.6vw, 21px);
+  color: rgba(250,246,238,.82);
+  max-width: 480px;
+  line-height:1.6;
+}
+
+.hero-ctas{ display:flex; gap:16px; margin-top: 44px; flex-wrap:wrap; }
+
+/* Cartes flottantes de statistiques — remplacent le hero image plein écran classique */
+.hero-floats{
+  display:flex; flex-direction:column; gap:14px;
+}
+.float-card{
+  background: rgba(250,246,238,.08);
+  border: 1px solid rgba(250,246,238,.18);
+  backdrop-filter: blur(14px);
+  border-radius: 3px;
+  padding: 18px 20px;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  opacity:0;
+  transform: translateX(24px);
+  transition: opacity .8s var(--ease), transform .8s var(--ease), border-color .3s ease, background .3s ease;
+}
+.float-card.is-visible{ opacity:1; transform:translateX(0); }
+.float-card:hover{ border-color: var(--or); background: rgba(250,246,238,.13); }
+.float-card svg{ width:26px; height:26px; flex-shrink:0; color: var(--or-clair); }
+.float-card .fc-num{
+  font-family: var(--f-display);
+  font-size: 20px;
+  color: var(--ivoire);
+  line-height:1.1;
+}
+.float-card .fc-label{
+  font-size: 12px;
+  color: rgba(250,246,238,.65);
+  margin-top:2px;
+}
+
+.hero-scroll{
+  position:absolute; right:40px; bottom:32px; z-index:3;
+  display:flex; align-items:center; gap:12px;
+  color: rgba(250,246,238,.6);
+  font-family: var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+}
+.hero-scroll .line{
+  width:1px; height:46px; background: rgba(250,246,238,.35);
+  position:relative; overflow:hidden;
+}
+.hero-scroll .line::after{
+  content:""; position:absolute; left:0; top:-100%; width:100%; height:100%;
+  background: var(--or-clair);
+  animation: scrollline 2.4s ease-in-out infinite;
+}
+@keyframes scrollline{
+  0%{ top:-100%; } 60%{ top:100%; } 100%{ top:100%; }
+}
+
+@media (max-width: 980px){
+  .hero{ align-items: stretch; padding-top:100px; }
+  .hero-bg{ clip-path: polygon(0 0, 100% 0, 100% 78%, 0 92%); }
+  .hero-claustra{ width:100%; }
+  .hero-grid{ grid-template-columns: 1fr; }
+  .hero-floats{ flex-direction:row; overflow-x:auto; padding-bottom:6px; }
+  .float-card{ min-width: 220px; }
+  .hero-scroll{ display:none; }
+}
+
+/* ==========================================================================
+   PRÉSENTATION
+   ========================================================================== */
+.presentation{
+  display:grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 80px;
+  align-items:center;
+}
+.presentation-visual{
+  position:relative;
+}
+.presentation-visual .img-main{
+  border-radius: 2px;
+  overflow:hidden;
+  aspect-ratio: 4/5;
+}
+.presentation-visual .img-main img{ width:100%; height:100%; object-fit:cover; }
+.presentation-visual .badge-float{
+  position:absolute;
+  bottom: -28px; left: -28px;
+  background: var(--vert);
+  color: var(--ivoire);
+  padding: 26px 28px;
+  max-width: 230px;
+  border-radius: 2px;
+  box-shadow: 0 24px 50px rgba(20,39,32,.28);
+}
+.badge-float .num{ font-family: var(--f-display); font-size:38px; color: var(--or-clair); }
+.badge-float .txt{ font-size:13px; margin-top:6px; color: rgba(250,246,238,.82); line-height:1.5; }
+
+.presentation-copy p{
+  font-size: 18px;
+  line-height: 1.85;
+  color: var(--anthracite-80);
+}
+.presentation-copy p + p{ margin-top: 20px; }
+.presentation-copy .lede{
+  font-family: var(--f-display);
+  font-style: italic;
+  font-size: 25px;
+  line-height:1.5;
+  color: var(--anthracite);
+  margin-bottom: 26px;
+}
+
+.audience-row{
+  display:flex; gap: 34px; margin-top: 40px; flex-wrap:wrap;
+}
+.audience-item{ display:flex; align-items:center; gap:10px; font-family: var(--f-mono); font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--vert); }
+.audience-item svg{ width:18px; height:18px; color: var(--or); }
+
+@media (max-width: 900px){
+  .presentation{ grid-template-columns: 1fr; gap: 56px; }
+  .presentation-visual .badge-float{ left:0; bottom:-24px; }
+}
+
+/* ==========================================================================
+   POURQUOI CHOISIR — grille en quinconce, pas des cartes uniformes
+   ========================================================================== */
+.raisons-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(38,38,31,.1);
+  border: 1px solid rgba(38,38,31,.1);
+}
+.raison{
+  background: var(--ivoire);
+  padding: 40px 30px;
+  display:flex;
+  flex-direction:column;
+  gap: 20px;
+  transition: background .35s ease, transform .35s ease;
+}
+.raison:nth-child(3n+2){ background: var(--beige-doux); }
+.raison:hover{ background: var(--vert); transform: translateY(-4px); }
+.raison:hover .raison-icon{ color: var(--or-clair); }
+.raison:hover h3, .raison:hover p{ color: var(--ivoire); }
+.raison-icon{ width:34px; height:34px; color: var(--or); transition: color .35s ease; }
+.raison h3{ font-size:17px; font-weight:500; transition: color .35s ease; }
+.raison p{ font-size: 14px; line-height:1.6; color: var(--anthracite-80); transition: color .35s ease; }
+
+@media (max-width: 980px){ .raisons-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 560px){ .raisons-grid{ grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   SERVICES — bandes alternées image / texte façon "planche contact"
+   ========================================================================== */
+.service-row{
+  display:grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 60px;
+  align-items:center;
+  padding: 56px 0;
+  border-top: 1px solid rgba(38,38,31,.1);
+}
+.service-row:last-child{ border-bottom: 1px solid rgba(38,38,31,.1); }
+.service-row:nth-child(even){ grid-template-columns: 1.2fr .8fr; }
+.service-row:nth-child(even) .service-visual{ order:2; }
+.service-visual{
+  aspect-ratio: 16/10.5;
+  overflow:hidden;
+  border-radius: 2px;
+}
+.service-visual img{ width:100%; height:100%; object-fit:cover; transition: transform .8s var(--ease); }
+.service-row:hover .service-visual img{ transform: scale(1.06); }
+.service-index{ font-family: var(--f-mono); color: var(--or); font-size:13px; letter-spacing:.1em; }
+.service-copy h3{ font-size: clamp(24px,2.6vw,32px); margin-top:12px; }
+.service-copy p{ margin-top:16px; font-size:16px; line-height:1.75; color: var(--anthracite-80); max-width: 480px; }
+.service-list{ margin-top:22px; display:flex; flex-wrap:wrap; gap:10px 22px; }
+.service-list li{ font-size:13.5px; color: var(--vert); display:flex; align-items:center; gap:8px; }
+.service-list li svg{ width:14px; height:14px; color:var(--or); }
+
+@media (max-width: 860px){
+  .service-row, .service-row:nth-child(even){ grid-template-columns:1fr; gap:28px; }
+  .service-row:nth-child(even) .service-visual{ order:0; }
+}
+
+/* ==========================================================================
+   NOS APPARTEMENTS — section sombre signature
+   ========================================================================== */
+.pro-wrap{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items:center;
+}
+.pro-visual{
+  position:relative;
+}
+.pro-visual .frame{
+  border: 1px solid rgba(201,162,75,.4);
+  position:absolute; inset: -18px auto auto -18px; width:60%; height:60%;
+  z-index:0;
+}
+.pro-visual .img{
+  position:relative; z-index:1;
+  aspect-ratio: 5/4;
+  overflow:hidden;
+  border-radius:2px;
+}
+.pro-visual .img img{ width:100%; height:100%; object-fit:cover; }
+
+.pro-features{ margin-top: 36px; display:flex; flex-direction:column; gap: 22px; }
+.pro-feature{ display:flex; gap:18px; align-items:flex-start; }
+.pro-feature svg{ width:26px; height:26px; color: var(--or-clair); flex-shrink:0; margin-top:2px; }
+.pro-feature h4{ color: var(--ivoire); font-size:16px; font-weight:500; }
+.pro-feature p{ font-size:14.5px; color: rgba(250,246,238,.68); margin-top:4px; line-height:1.6; }
+
+@media (max-width: 900px){
+  .pro-wrap{ grid-template-columns:1fr; gap:44px; }
+  .pro-visual .frame{ display:none; }
+}
+
+/* ==========================================================================
+   INFOS PRATIQUES — bande façon "carte d'embarquement"
+   ========================================================================== */
+.ticket{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  align-items:center;
+  background: var(--vert-fonce);
+  color: var(--ivoire);
+  border-radius: 3px;
+  overflow:hidden;
+  position:relative;
+}
+.ticket::before{
+  content:"";
+  position:absolute; inset:0;
+  background-image: radial-gradient(circle at 8px 50%, transparent 8px, var(--ivoire) 8px);
+  background-size: 100% 100%;
+  opacity:0;
+}
+.ticket-item{
+  padding: 46px 36px;
+  border-right: 1px dashed rgba(250,246,238,.22);
+  position:relative;
+}
+.ticket-item:last-of-type{ border-right:none; }
+.ticket-eyebrow{ font-family:var(--f-mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color: var(--or-clair); }
+.ticket-value{ font-family: var(--f-display); font-size: clamp(28px,3vw,40px); margin-top:10px; }
+.ticket-sub{ font-size:13px; color: rgba(250,246,238,.6); margin-top:6px; }
+.ticket-cta{ padding: 20px 40px; }
+
+@media (max-width: 900px){
+  .ticket{ grid-template-columns:1fr 1fr; }
+  .ticket-item{ border-bottom: 1px dashed rgba(250,246,238,.22); border-right:none; }
+  .ticket-cta{ grid-column: 1/-1; padding: 28px 36px 40px; }
+}
+
+/* ==========================================================================
+   AVIS CLIENTS
+   ========================================================================== */
+.avis-head{
+  display:flex; align-items:flex-end; justify-content:space-between; gap:40px; flex-wrap:wrap;
+  margin-bottom: 60px;
+}
+.avis-score{ display:flex; align-items:center; gap:22px; }
+.avis-score .big{ font-family: var(--f-display); font-size:64px; line-height:1; color: var(--vert); }
+.stars{ display:flex; gap:4px; color: var(--or); }
+.stars svg{ width:18px; height:18px; }
+.avis-score .meta{ font-size:13px; color: var(--anthracite-80); margin-top:6px; }
+
+.avis-grid{
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 28px;
+}
+.avis-card{
+  background: var(--blanc);
+  border: 1px solid rgba(38,38,31,.09);
+  padding: 34px 30px;
+  border-radius: 2px;
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.avis-card:nth-child(2){ margin-top: 34px; }
+.avis-card:hover{ transform: translateY(-6px); box-shadow: 0 26px 48px rgba(38,38,31,.09); }
+.avis-card .stars{ margin-bottom: 18px; }
+.avis-card p{ font-size:15.5px; line-height:1.75; color: var(--anthracite); font-style:italic; }
+.avis-author{ display:flex; align-items:center; gap:12px; margin-top: 24px; }
+.avis-avatar{
+  width:38px; height:38px; border-radius:50%;
+  background: var(--vert);
+  color: var(--or-clair);
+  display:flex; align-items:center; justify-content:center;
+  font-family: var(--f-display); font-size:15px;
+}
+.avis-name{ font-size:13.5px; font-weight:600; }
+.avis-tag{ font-size:12px; color: var(--anthracite-80); }
+
+@media (max-width: 900px){
+  .avis-grid{ grid-template-columns:1fr; }
+  .avis-card:nth-child(2){ margin-top:0; }
+}
+
+/* ==========================================================================
+   RÉSERVATION — formulaire
+   ========================================================================== */
+.reservation-wrap{
+  display:grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 0;
+  background: var(--blanc);
+  border: 1px solid rgba(38,38,31,.1);
+  border-radius: 3px;
+  overflow:hidden;
+}
+.reservation-aside{
+  background: var(--vert);
+  color: var(--ivoire);
+  padding: 56px 48px;
+  position:relative;
+}
+.reservation-aside::after{
+  content:"";
+  position:absolute; right:0; top:0; bottom:0; width:120px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23C23C4C' stroke-width='1' opacity='0.16'%3E%3Cpath d='M2 30 L30 2 L58 30 L30 58 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 60px 60px;
+  opacity:.7;
+}
+.reservation-aside h3{ font-size: 28px; color: var(--ivoire); line-height:1.25; }
+.reservation-aside p{ margin-top:18px; font-size:14.5px; color: rgba(250,246,238,.72); line-height:1.7; }
+.reservation-points{ margin-top: 34px; display:flex; flex-direction:column; gap:16px; }
+.reservation-points li{ display:flex; gap:12px; align-items:center; font-size:14px; }
+.reservation-points svg{ width:18px; height:18px; color: var(--or-clair); flex-shrink:0; }
+
+.reservation-form{ padding: 56px 48px; }
+.form-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: 22px 20px; }
+.field{ display:flex; flex-direction:column; gap:8px; }
+.field.full{ grid-column: 1/-1; }
+.field label{ font-family: var(--f-mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color: var(--anthracite-80); }
+.field input, .field select, .field textarea{
+  font-family: var(--f-texte);
+  font-size: 15px;
+  padding: 13px 14px;
+  border: 1px solid rgba(38,38,31,.2);
+  border-radius: 2px;
+  background: var(--ivoire);
+  color: var(--anthracite);
+  transition: border-color .3s ease, box-shadow .3s ease;
+}
+.field input:focus, .field select:focus, .field textarea:focus{
+  border-color: var(--or);
+  box-shadow: 0 0 0 3px rgba(176,141,79,.15);
+  outline:none;
+}
+.field textarea{ resize: vertical; min-height: 96px; }
+.form-actions{ margin-top: 30px; display:flex; align-items:center; gap:20px; flex-wrap:wrap; }
+.form-note{ font-size:12.5px; color: var(--anthracite-80); max-width: 320px; line-height:1.6; }
+.form-msg{
+  margin-top:18px; font-size:13.5px; padding:12px 16px; border-radius:2px;
+  background: rgba(31,58,46,.08); color: var(--vert); display:none;
+}
+.form-msg.show{ display:block; }
+
+@media (max-width: 900px){
+  .reservation-wrap{ grid-template-columns:1fr; }
+  .form-grid{ grid-template-columns:1fr; }
+}
+@media (max-width: 600px){
+  .reservation-aside, .reservation-form{ padding: 40px 26px; }
+}
+
+/* ==========================================================================
+   CONTACT & CARTE
+   ========================================================================== */
+.contact-wrap{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items:start;
+}
+.contact-list{ display:flex; flex-direction:column; gap: 30px; margin-top: 36px; }
+.contact-item{ display:flex; gap:18px; }
+.contact-item svg{ width:24px; height:24px; color: var(--or); flex-shrink:0; margin-top:3px; }
+.contact-item h4{ font-size:15px; font-weight:600; }
+.contact-item p, .contact-item a{ font-size:14.5px; color: var(--anthracite-80); margin-top:4px; line-height:1.6; }
+.contact-item a:hover{ color: var(--vert); }
+
+.map-frame{
+  border-radius: 2px;
+  overflow:hidden;
+  aspect-ratio: 4/5;
+  border: 1px solid rgba(38,38,31,.12);
+}
+.map-frame iframe{ width:100%; height:100%; border:0; filter: saturate(.85) contrast(1.02); }
+
+@media (max-width: 900px){
+  .contact-wrap{ grid-template-columns:1fr; gap:50px; }
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+footer{
+  background: var(--anthracite);
+  color: rgba(250,246,238,.72);
+  padding-top: 90px;
+}
+.footer-claustra{
+  height: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='40' viewBox='0 0 64 40'%3E%3Cg fill='none' stroke='%23C23C4C' stroke-width='1' opacity='0.5'%3E%3Cpath d='M4 34 L32 6 L60 34'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 64px 40px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns: 1.3fr .8fr .8fr .9fr;
+  gap: 50px;
+  padding: 20px 0 60px;
+}
+.footer-brand .logo{ color: var(--ivoire); margin-bottom: 18px; }
+.footer-brand p{ font-size:14px; line-height:1.7; max-width:280px; }
+.footer-social{ display:flex; gap:14px; margin-top:24px; }
+.footer-social a{
+  width:38px; height:38px; border-radius:50%;
+  border: 1px solid rgba(250,246,238,.2);
+  display:flex; align-items:center; justify-content:center;
+  transition: border-color .3s ease, background .3s ease;
+}
+.footer-social a:hover{ border-color: var(--or); background: rgba(201,162,75,.1); }
+.footer-social svg{ width:16px; height:16px; }
+.footer-note{ font-size: 11px; color: rgba(250,246,238,.4); margin-top:20px; }
+
+.footer-col h5{
+  font-family: var(--f-mono);
+  font-size: 11.5px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color: var(--or-clair);
+  margin-bottom: 22px;
+}
+.footer-col ul{ display:flex; flex-direction:column; gap:14px; }
+.footer-col a{ font-size:14px; transition: color .3s ease; }
+.footer-col a:hover{ color: var(--ivoire); }
+.footer-col p{ font-size:14px; line-height:1.7; }
+
+.footer-bottom{
+  border-top: 1px solid rgba(250,246,238,.1);
+  padding: 26px 0 34px;
+  display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+  font-size: 12.5px;
+  color: rgba(250,246,238,.45);
+}
+
+@media (max-width: 900px){
+  .footer-grid{ grid-template-columns: 1fr 1fr; gap:40px; }
+}
+@media (max-width: 560px){
+  .footer-grid{ grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   BOUTON WHATSAPP FLOTTANT
+   ========================================================================== */
+.whatsapp-float{
+  position: fixed;
+  right: 26px; bottom: 26px;
+  z-index: 600;
+  width: 60px; height:60px;
+  border-radius: 50%;
+  background: var(--vert);
+  color: var(--ivoire);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow: 0 14px 30px rgba(20,39,32,.35);
+  transition: transform .35s var(--ease), background .35s ease;
+  animation: floatpulse 3.2s ease-in-out infinite;
+}
+.whatsapp-float:hover{ transform: scale(1.08); background: var(--vert-fonce); }
+.whatsapp-float svg{ width:28px; height:28px; }
+@keyframes floatpulse{
+  0%,100%{ box-shadow: 0 14px 30px rgba(20,39,32,.35), 0 0 0 0 rgba(31,58,46,.35); }
+  50%{ box-shadow: 0 14px 30px rgba(20,39,32,.35), 0 0 0 12px rgba(31,58,46,0); }
+}
+@media (max-width: 560px){
+  .whatsapp-float{ right:16px; bottom:16px; width:54px; height:54px; }
+}
+
+/* ==========================================================================
+   ANIMATIONS D'APPARITION AU SCROLL
+   ========================================================================== */
+.reveal{
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .9s var(--ease), transform .9s var(--ease);
+}
+.reveal.is-visible{ opacity:1; transform: translateY(0); }
+.reveal-delay-1{ transition-delay: .1s; }
+.reveal-delay-2{ transition-delay: .2s; }
+.reveal-delay-3{ transition-delay: .3s; }
+</style>
+</head>
+<body>
+
+<!-- ============================= HEADER ============================= -->
+<header id="siteHeader">
+  <div class="container header-row">
+    <a href="#accueil" class="logo">
+      <svg class="logo-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 50 L32 12 L56 50 Z" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M18 50 L32 26 L46 50" stroke="#C23C4C" stroke-width="2.2"/>
+      </svg>
+      <span>REDDINGTON<small>Guest House — Douala</small></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#accueil">Accueil</a>
+      <a href="#presentation">La maison</a>
+      <a href="#services">Services</a>
+      <a href="#professionnels">Appartements</a>
+      <a href="#avis">Avis</a>
+      <a href="#reservation">Réservation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-cta">
+      <a href="#reservation" class="btn btn-primary">Réserver</a>
+      <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================= HERO ============================= -->
+<section class="hero" id="accueil">
+  <div class="hero-bg" id="heroBg">
+    <img src="https://images.unsplash.com/photo-1677129667171-92abd8740fa3?q=80&w=1800&auto=format&fit=crop" alt="Salon élégant et chaleureux — visuel d'illustration">
+  </div>
+  <div class="hero-claustra" aria-hidden="true"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow">Douala · Cameroun</div>
+        <h1>REDDINGTON<br><em>by jvTE</em></h1>
+        <p class="hero-slogan">Une guest house tout confort face au Grand Mall de Douala. Appartements climatisés, cuisine équipée et salle de bain privée — pour un séjour où rien ne manque.</p>
+        <div class="hero-ctas">
+          <a href="#reservation" class="btn btn-primary">Vérifier les disponibilités</a>
+          <a href="#presentation" class="btn btn-ghost">Découvrir la maison</a>
+        </div>
+      </div>
+
+      <div class="hero-floats">
+        <div class="float-card reveal-delay-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2z"/><path d="M19 15l.7 2.1L22 18l-2.3.9L19 21l-.7-2.1L16 18l2.3-.9L19 15z"/></svg>
+          <div>
+            <div class="fc-num">4.0 / 5</div>
+            <div class="fc-label">Note moyenne — 15 avis Google</div>
+          </div>
+        </div>
+        <div class="float-card reveal-delay-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 16.5a2.5 2.5 0 005 0V3m-2.5 0v13.5M2.5 10l10-6M2.5 14l10 6M21.5 10l-10-6M21.5 14l-10 6"/></svg>
+          <div>
+            <div class="fc-num">Climatisation</div>
+            <div class="fc-label">Dans tous les appartements</div>
+          </div>
+        </div>
+        <div class="float-card reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+          <div>
+            <div class="fc-num">Cuisine équipée</div>
+            <div class="fc-label">Micro-ondes inclus, dans chaque logement</div>
+          </div>
+        </div>
+        <div class="float-card reveal-delay-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>
+          <div>
+            <div class="fc-num">Salle de bain privée</div>
+            <div class="fc-label">Dans chaque appartement</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll"><span>Défiler</span><span class="line"></span></div>
+</section>
+
+<!-- ============================= PRÉSENTATION ============================= -->
+<section class="section" id="presentation">
+  <div class="container presentation">
+    <div class="presentation-visual reveal">
+      <div class="img-main">
+        <img src="https://images.unsplash.com/photo-1774192621035-20d11389f781?q=80&w=1400&auto=format&fit=crop" alt="Salon confortable et élégant — visuel d'illustration">
+      </div>
+      <div class="badge-float">
+        <div class="num">100%</div>
+        <div class="txt">Des appartements climatisés, avec cuisine et salle de bain privée</div>
+      </div>
+    </div>
+
+    <div class="presentation-copy">
+      <div class="eyebrow">Notre maison</div>
+      <h2 style="font-size:clamp(28px,3.6vw,40px); margin-bottom:26px; line-height:1.15;">Une adresse pensée comme un lieu de vie, pas comme une simple étape</h2>
+      <p class="lede reveal">« Ici, on pose ses valises comme chez soi. »</p>
+      <p class="reveal">Chez REDDINGTON by jvTE, chaque appartement répond à une même exigence : offrir à Douala une adresse où le confort ne sacrifie jamais l'élégance. Situés face au Grand Mall, nos logements climatisés, avec cuisine et salle de bain privée, sont pensés comme de véritables refuges au cœur de la ville.</p>
+      <p class="reveal reveal-delay-1">Le mobilier, choisi avec soin, la propreté irréprochable des espaces et l'attention portée à chaque arrivée composent un accueil que retrouvent aussi bien les familles en escapade que les voyageurs de passage. Une maison où l'on se sent attendu, à toute heure.</p>
+
+      <div class="audience-row reveal reveal-delay-2">
+        <div class="audience-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21v-2a4 4 0 014-4h2a4 4 0 014 4v2M15 21v-2a4 4 0 013-3.87M9 11a4 4 0 100-8 4 4 0 000 8zM17 11a4 4 0 00-1-7.87"/></svg>
+          Familles
+        </div>
+        <div class="audience-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l7-9 7 9-7 9-7-9z"/><path d="M14 3l7 9-7 9"/></svg>
+          Voyageurs
+        </div>
+        <div class="audience-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          Séjours prolongés
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="claustra-divider" aria-hidden="true"></div>
+
+<!-- ============================= POURQUOI NOUS CHOISIR ============================= -->
+<section class="section section--beige" id="raisons">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Pourquoi nous choisir</div>
+      <h2>Huit raisons de poser vos valises ici</h2>
+      <p>Des attentions concrètes, pensées pour le quotidien de nos hôtes — qu'ils viennent pour une nuit ou pour un séjour prolongé.</p>
+    </div>
+  </div>
+
+  <div class="container" style="padding:0;">
+    <div class="raisons-grid reveal">
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg>
+        <h3>Appartements climatisés</h3>
+        <p>Une fraîcheur constante, quelle que soit la saison à Douala.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <h3>Belle luminosité</h3>
+        <p>De larges ouvertures qui laissent entrer la lumière naturelle toute la journée.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 13l4 4L19 7"/></svg>
+        <h3>Logements propres</h3>
+        <p>Un entretien rigoureux, appartement après appartement, jour après jour.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20V10l9-6 9 6v10"/><path d="M9 20v-6h6v6"/></svg>
+        <h3>Mobilier élégant</h3>
+        <p>Un ameublement choisi pour son confort autant que pour son allure.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+        <h3>Cuisine équipée</h3>
+        <p>Une cuisine complète dans chaque appartement, pour cuisiner comme à la maison.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v4M16 4v4M4 10h16"/></svg>
+        <h3>Micro-ondes inclus</h3>
+        <p>Un micro-ondes disponible dans chaque logement, pour toute la durée du séjour.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg>
+        <h3>Wi-Fi gratuit</h3>
+        <p>Une connexion internet incluse, sans le moindre supplément.</p>
+      </div>
+      <div class="raison">
+        <svg class="raison-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>
+        <h3>Salle de bain privée</h3>
+        <p>Chaque appartement dispose de sa propre salle de bain privée.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SERVICES ============================= -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Nos services</div>
+      <h2>Tout ce qu'il faut, exactement où il faut</h2>
+      <p>Des prestations pensées pour le confort du quotidien, comme à la maison.</p>
+    </div>
+
+    <div class="service-row reveal">
+      <div class="service-visual">
+        <img src="https://images.unsplash.com/photo-1702255489644-392758161f1f?q=80&w=1200&auto=format&fit=crop" alt="Chambre lumineuse avec fenêtre — visuel d'illustration">
+      </div>
+      <div class="service-copy">
+        <div class="service-index">01 — Confort</div>
+        <h3>Climatisation complète</h3>
+        <p>Chaque appartement est équipé d'un système de climatisation individuel, pour un sommeil paisible quelle que soit la chaleur du jour.</p>
+        <ul class="service-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Réglage individuel</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Entretien régulier</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-row reveal">
+      <div class="service-visual">
+        <img src="https://images.unsplash.com/photo-1720540244592-b4124532b318?q=80&w=1200&auto=format&fit=crop" alt="Cuisine équipée — visuel d'illustration">
+      </div>
+      <div class="service-copy">
+        <div class="service-index">02 — Cuisine</div>
+        <h3>Cuisine entièrement équipée</h3>
+        <p>Une cuisine complète, avec micro-ondes inclus, pour préparer vos repas en toute liberté pendant votre séjour.</p>
+        <ul class="service-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Micro-ondes inclus</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Équipements complets</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-row reveal">
+      <div class="service-visual">
+        <img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?q=80&w=1200&auto=format&fit=crop" alt="Salle de bain moderne — visuel d'illustration">
+      </div>
+      <div class="service-copy">
+        <div class="service-index">03 — Intimité</div>
+        <h3>Salle de bain privée</h3>
+        <p>Chaque appartement dispose de sa propre salle de bain privée, pensée pour votre confort et votre tranquillité.</p>
+        <ul class="service-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Privée & indépendante</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Entretien quotidien</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-row reveal">
+      <div class="service-visual">
+        <img src="https://images.unsplash.com/photo-1768346564825-6f90c0b89e2e?q=80&w=1200&auto=format&fit=crop" alt="Parking résidentiel — visuel d'illustration">
+      </div>
+      <div class="service-copy">
+        <div class="service-index">04 — Praticité</div>
+        <h3>Wi-Fi &amp; parking gratuits</h3>
+        <p>Une connexion internet et un stationnement inclus, pensés pour simplifier votre quotidien sur place.</p>
+        <ul class="service-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Wi-Fi haut débit</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Parking sur place</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= NOS APPARTEMENTS ============================= -->
+<section class="section section--vert" id="professionnels">
+  <div class="hero-claustra" style="opacity:.5;" aria-hidden="true"></div>
+  <div class="container pro-wrap">
+    <div class="pro-visual reveal">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="img">
+        <img src="https://images.unsplash.com/photo-1503423571797-2d2bb372094a?q=80&w=1200&auto=format&fit=crop" alt="Salon confortable et moderne — visuel d'illustration">
+      </div>
+    </div>
+
+    <div>
+      <div class="eyebrow">Nos appartements</div>
+      <h2 style="font-size:clamp(28px,3.4vw,40px); color:var(--ivoire); line-height:1.15;">Un cadre confortable pour un séjour comme à la maison</h2>
+      <p style="margin-top:18px; font-size:16px; color:rgba(250,246,238,.75); line-height:1.75; max-width:480px;">REDDINGTON by jvTE propose des appartements entièrement équipés, pensés pour l'autonomie et le confort — que vous restiez une nuit ou plusieurs semaines.</p>
+
+      <div class="pro-features">
+        <div class="pro-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+          <div>
+            <h4>Cuisine équipée</h4>
+            <p>Une cuisine complète avec micro-ondes, dans chaque appartement.</p>
+          </div>
+        </div>
+        <div class="pro-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>
+          <div>
+            <h4>Salle de bain privée</h4>
+            <p>Un espace personnel, indépendant, dans chaque logement.</p>
+          </div>
+        </div>
+        <div class="pro-feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 17V7h4a3 3 0 010 6H9"/></svg>
+          <div>
+            <h4>Parking sur place</h4>
+            <p>Un stationnement gratuit mis à disposition de nos hôtes.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#reservation" class="btn btn-dark" style="margin-top:38px; background:var(--or); color:var(--ivoire);">Vérifier les disponibilités</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= INFOS PRATIQUES ============================= -->
+<section class="section" style="padding-top:90px; padding-bottom:90px;">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Infos pratiques</div>
+      <h2>Ce qu'il faut savoir avant d'arriver</h2>
+    </div>
+
+    <div class="ticket reveal">
+      <div class="ticket-item">
+        <div class="ticket-eyebrow">Arrivée</div>
+        <div class="ticket-value">14:00</div>
+        <div class="ticket-sub">Check-in</div>
+      </div>
+      <div class="ticket-item">
+        <div class="ticket-eyebrow">Départ</div>
+        <div class="ticket-value">12:00</div>
+        <div class="ticket-sub">Check-out</div>
+      </div>
+      <div class="ticket-item">
+        <div class="ticket-eyebrow">Capacité</div>
+        <div class="ticket-value">3 pers.</div>
+        <div class="ticket-sub">Jusqu'à 3 hôtes</div>
+      </div>
+      <div class="ticket-cta">
+        <a href="#reservation" class="btn btn-primary">Réserver mon appartement</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="claustra-divider" aria-hidden="true"></div>
+
+<!-- ============================= AVIS CLIENTS ============================= -->
+<section class="section section--beige" id="avis">
+  <div class="container">
+    <div class="avis-head reveal">
+      <div>
+        <div class="eyebrow">Avis clients</div>
+        <h2 style="font-size:clamp(28px,3.4vw,38px);">Ce que nos hôtes en disent</h2>
+      </div>
+      <div class="avis-score">
+        <div class="big" id="scoreCounter">0.0</div>
+        <div>
+          <div class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          </div>
+          <div class="meta">Basé sur <strong id="reviewCounter">0</strong> avis Google</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="max-width:640px; margin:-30px 0 46px; font-size:13px; color:var(--anthracite-80);">Avis authentiques laissés par nos hôtes sur Google.</p>
+
+    <div class="avis-grid">
+      <div class="avis-card reveal">
+        <div class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+        </div>
+        <p>« Cet hôte est un petit paradis sur terre. Le personnel est très accueillant. »</p>
+        <div class="avis-author">
+          <div class="avis-avatar">B.</div>
+          <div><div class="avis-name">Brondon Tchinda</div><div class="avis-tag">Avis Google</div></div>
+        </div>
+      </div>
+
+      <div class="avis-card reveal reveal-delay-1">
+        <div class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 6.9L12 17.8 5.8 21l1.4-6.9L2 9.3l7-.8z"/></svg>
+        </div>
+        <p>« Le Reddington est très agréable, accueillant et propre. »</p>
+        <div class="avis-author">
+          <div class="avis-avatar">D.</div>
+          <div><div class="avis-name">Diane M.</div><div class="avis-tag">Avis Google</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= RÉSERVATION ============================= -->
+<section class="section" id="reservation">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Réservation</div>
+      <h2>Vérifiez vos disponibilités</h2>
+      <p>Renseignez vos dates et vos coordonnées : votre demande est transmise directement à notre réception via WhatsApp, pour une réponse rapide.</p>
+    </div>
+
+    <div class="reservation-wrap reveal">
+      <div class="reservation-aside">
+        <h3>Une réponse rapide, un accueil personnalisé</h3>
+        <p>Aucune réservation en ligne automatisée : chaque demande est confirmée directement par notre équipe.</p>
+        <ul class="reservation-points">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg>Confirmation sous quelques heures</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg>Check-in dès 14h00</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg>Appartements tout équipés</li>
+        </ul>
+      </div>
+
+      <form class="reservation-form" id="bookingForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="resNom">Nom complet</label>
+            <input type="text" id="resNom" name="nom" required placeholder="Votre nom">
+          </div>
+          <div class="field">
+            <label for="resTel">Téléphone</label>
+            <input type="tel" id="resTel" name="telephone" required placeholder="+237 ...">
+          </div>
+          <div class="field">
+            <label for="resArrivee">Date d'arrivée</label>
+            <input type="date" id="resArrivee" name="arrivee" required>
+          </div>
+          <div class="field">
+            <label for="resDepart">Date de départ</label>
+            <input type="date" id="resDepart" name="depart" required>
+          </div>
+          <div class="field">
+            <label for="resChambre">Formule souhaitée</label>
+            <select id="resChambre" name="chambre">
+              <option value="Appartement standard">Appartement standard</option>
+              <option value="Séjour prolongé">Séjour prolongé</option>
+              <option value="Je ne sais pas encore">Je ne sais pas encore</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="resPersonnes">Nombre de personnes</label>
+            <input type="number" id="resPersonnes" name="personnes" min="1" max="3" value="1">
+          </div>
+          <div class="field full">
+            <label for="resMessage">Message (optionnel)</label>
+            <textarea id="resMessage" name="message" placeholder="Demande particulière, précisions sur votre séjour..."></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Envoyer ma demande via WhatsApp</button>
+          <span class="form-note">En envoyant ce formulaire, vous serez redirigé vers WhatsApp avec votre demande déjà rédigée, prête à être envoyée à notre réception.</span>
+        </div>
+        <div class="form-msg" id="formMsg">Votre demande est prête — poursuivez l'envoi dans WhatsApp pour la transmettre à notre équipe.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="claustra-divider" aria-hidden="true"></div>
+
+<!-- ============================= CONTACT & CARTE ============================= -->
+<section class="section" id="contact">
+  <div class="container contact-wrap">
+    <div class="reveal">
+      <div class="eyebrow">Contact</div>
+      <h2 style="font-size:clamp(28px,3.4vw,38px);">Nous trouver, nous joindre</h2>
+
+      <div class="contact-list">
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <h4>Adresse</h4>
+            <p>Face Grand Mall, N3, Douala, Cameroun</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.5 2.1L8 9.7a16 16 0 006.3 6.3l1.2-1.2a2 2 0 012.1-.5c.9.3 1.8.5 2.7.6a2 2 0 011.7 2.1z"/></svg>
+          <div>
+            <h4>Téléphone</h4>
+            <a href="tel:+237697108952">+237 6 97 10 89 52</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <div>
+            <h4>Repère</h4>
+            <p>En face du Grand Mall, quartier N3</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20v-3a4 4 0 014-4h8a4 4 0 014 4v3"/><circle cx="12" cy="7" r="4"/></svg>
+          <div>
+            <h4>Capacité</h4>
+            <p>Jusqu'à 3 personnes par appartement</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/237697108952?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20appartements%20et%20disponibilit%C3%A9s." target="_blank" rel="noopener" class="btn btn-dark" style="margin-top:36px;">Écrire sur WhatsApp</a>
+    </div>
+
+    <div class="map-frame reveal reveal-delay-1">
+      <iframe src="https://www.google.com/maps?q=Face+Grand+Mall+N3+Douala+Cameroun&output=embed" title="Localisation de REDDINGTON by jvTE sur Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer>
+  <div class="footer-claustra" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <svg class="logo-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M8 50 L32 12 L56 50 Z" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M18 50 L32 26 L46 50" stroke="#C23C4C" stroke-width="2.2"/>
+          </svg>
+          <span>REDDINGTON by jvTE</span>
+        </div>
+        <p>Guest house tout confort à Douala, face au Grand Mall. Appartements climatisés, avec cuisine équipée et salle de bain privée.</p>
+        <div class="footer-social">
+          <!-- Réseaux sociaux — liens d'exemple, à remplacer par les comptes réels de l'établissement -->
+          <a href="#" aria-label="Facebook (exemple)" title="Facebook — lien d'exemple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 8h2V4h-2a4 4 0 00-4 4v2H9v4h2v6h4v-6h2.5l.5-4H15V8z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram (exemple)" title="Instagram — lien d'exemple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="https://wa.me/237697108952" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.5L3 20l1.1-5.4A8.5 8.5 0 1121 11.5z"/></svg>
+          </a>
+        </div>
+        <p class="footer-note">Réseaux sociaux présentés à titre d'exemple — à connecter aux comptes officiels de l'établissement.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="#presentation">La maison</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#professionnels">Appartements</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#reservation">Réservation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><p>Face Grand Mall, N3, Douala</p></li>
+          <li><a href="tel:+237697108952">+237 6 97 10 89 52</a></li>
+          <li><p>Cameroun</p></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Infos pratiques</h5>
+        <ul>
+          <li><p>Check-in 14:00 — Check-out 12:00</p></li>
+          <li><p>Jusqu'à 3 personnes</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> REDDINGTON by jvTE — Douala, Cameroun</span>
+      <span>Site conçu avec soin pour une expérience premium</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================= BOUTON WHATSAPP FLOTTANT ============================= -->
+<a class="whatsapp-float"
+   href="https://wa.me/237697108952?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20appartements%20et%20disponibilit%C3%A9s."
+   target="_blank" rel="noopener" aria-label="Contacter REDDINGTON sur WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.5L3 20l1.1-5.4A8.5 8.5 0 1121 11.5z"/></svg>
+</a>
+
+<script>
+/* ==========================================================================
+   JAVASCRIPT NATIF — pas de dépendance externe
+   ========================================================================== */
+(function(){
+  "use strict";
+
+  /* ---- Année du copyright ---- */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ---- Header : état "scrolled" ---- */
+  var header = document.getElementById('siteHeader');
+  function onScrollHeader(){
+    if(window.scrollY > 40){ header.classList.add('is-scrolled'); }
+    else { header.classList.remove('is-scrolled'); }
+  }
+  onScrollHeader();
+  window.addEventListener('scroll', onScrollHeader, { passive:true });
+
+  /* ---- Menu mobile ---- */
+  var burger = document.getElementById('burgerBtn');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('active', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.classList.remove('active');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---- Apparition progressive au scroll ---- */
+  var revealEls = document.querySelectorAll('.reveal, .float-card');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  }
+
+  /* ---- Compteurs animés (note & nombre d'avis) ---- */
+  var scoreEl = document.getElementById('scoreCounter');
+  var reviewEl = document.getElementById('reviewCounter');
+  var countersStarted = false;
+
+  function animateCounters(){
+    if(countersStarted) return;
+    countersStarted = true;
+    var duration = 1400;
+    var start = null;
+
+    function step(ts){
+      if(!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      scoreEl.textContent = (eased * 4.0).toFixed(1);
+      reviewEl.textContent = Math.round(eased * 15);
+      if(progress < 1){ requestAnimationFrame(step); }
+    }
+    requestAnimationFrame(step);
+  }
+
+  if('IntersectionObserver' in window && scoreEl){
+    var counterObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          animateCounters();
+          counterObserver.disconnect();
+        }
+      });
+    }, { threshold: 0.4 });
+    counterObserver.observe(scoreEl);
+  }
+
+  /* ---- Parallaxe très légère sur le fond du héros ---- */
+  var heroBg = document.getElementById('heroBg');
+  var ticking = false;
+  function onScrollParallax(){
+    if(!heroBg) return;
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        var offset = window.scrollY;
+        if(offset < window.innerHeight){
+          heroBg.style.transform = 'translateY(' + (offset * 0.12) + 'px)';
+        }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScrollParallax, { passive:true });
+
+  /* ---- Formulaire de réservation -> demande pré-remplie WhatsApp ---- */
+  var form = document.getElementById('bookingForm');
+  var formMsg = document.getElementById('formMsg');
+  var WHATSAPP_NUMBER = '237697108952';
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    var nom = document.getElementById('resNom').value.trim();
+    var tel = document.getElementById('resTel').value.trim();
+    var arrivee = document.getElementById('resArrivee').value;
+    var depart = document.getElementById('resDepart').value;
+    var chambre = document.getElementById('resChambre').value;
+    var personnes = document.getElementById('resPersonnes').value;
+    var message = document.getElementById('resMessage').value.trim();
+
+    function formatDate(d){
+      if(!d) return 'non précisée';
+      var parts = d.split('-');
+      return parts.length === 3 ? (parts[2] + '/' + parts[1] + '/' + parts[0]) : d;
+    }
+
+    var lignes = [
+      'Bonjour, je souhaite réserver un appartement à REDDINGTON by jvTE.',
+      'Nom : ' + (nom || 'non précisé'),
+      'Téléphone : ' + (tel || 'non précisé'),
+      'Arrivée : ' + formatDate(arrivee),
+      'Départ : ' + formatDate(depart),
+      'Formule souhaitée : ' + chambre,
+      'Nombre de personnes : ' + (personnes || '1')
+    ];
+    if(message){ lignes.push('Message : ' + message); }
+
+    var texte = encodeURIComponent(lignes.join('\n'));
+    var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + texte;
+
+    formMsg.classList.add('show');
+    window.open(url, '_blank', 'noopener');
+  });
+
+  /* ---- Contraintes de dates : le départ ne peut pas précéder l'arrivée ---- */
+  var arriveeInput = document.getElementById('resArrivee');
+  var departInput = document.getElementById('resDepart');
+  arriveeInput.addEventListener('change', function(){
+    departInput.min = arriveeInput.value;
+  });
+
+})();
+</script>
+</body>
+</html>
